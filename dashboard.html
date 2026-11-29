@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard · CarePoint Hospital</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="dashboard">
+<div class="app">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><span class="cross"><svg width="22" height="22" viewBox="0 0 24 24" fill="#0e5a5f"><path d="M9 2h6v7h7v6h-7v7H9v-7H2V9h7z"/></svg></span>CarePoint</div>
+    <nav>
+      <ul class="menu">
+        <li><a href="dashboard.html" class="active"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>Dashboard</a></li>
+
+        <li class="group-title">Clinical</li>
+        <li>
+          <button class="parent" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M17 11a3 3 0 100-6M22 21c0-3-2-5-4-5"/></svg>Patients<svg class="chev ico" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+          <ul class="submenu">
+            <li><a href="#">All patients</a></li>
+            <li><a href="#">Register patient</a></li>
+            <li><a href="#">Admissions</a></li>
+            <li><a href="#">Discharge summary</a></li>
+          </ul>
+        </li>
+        <li>
+          <button class="parent" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M5 21v-3a5 5 0 015-5h4a5 5 0 015 5v3M10 15v3a2 2 0 004 0v-3"/></svg>Doctors<svg class="chev ico" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+          <ul class="submenu">
+            <li><a href="#">Doctor directory</a></li>
+            <li><a href="#">Add doctor</a></li>
+            <li><a href="#">Duty roster</a></li>
+          </ul>
+        </li>
+        <li>
+          <button class="parent" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/></svg>Appointments<svg class="chev ico" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+          <ul class="submenu">
+            <li><a href="#">Today's schedule</a></li>
+            <li><a href="#">Book appointment</a></li>
+            <li><a href="#">Cancellations</a></li>
+          </ul>
+        </li>
+        <li>
+          <button class="parent" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24"><path d="M3 18v-6a2 2 0 012-2h14a2 2 0 012 2v6M3 18h18M3 14V6M7 10V8h4v2"/></svg>Wards &amp; beds<svg class="chev ico" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+          <ul class="submenu">
+            <li><a href="#">Bed availability</a></li>
+            <li><a href="#">Assign bed</a></li>
+            <li><a href="#">Operation theatres</a></li>
+          </ul>
+        </li>
+
+        <li class="group-title">Services</li>
+        <li>
+          <button class="parent" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24"><path d="M10 3h4v4h4v4h-4v4h-4v-4H6V7h4zM4 21h16"/></svg>Pharmacy<svg class="chev ico" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+          <ul class="submenu">
+            <li><a href="#">Medicine stock</a></li>
+            <li><a href="#">Prescriptions</a></li>
+            <li><a href="#">Suppliers</a></li>
+          </ul>
+        </li>
+        <li>
+          <button class="parent" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24"><path d="M9 3v8L4 20a1 1 0 001 1h14a1 1 0 001-1l-5-9V3M8 3h8"/></svg>Laboratory<svg class="chev ico" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+          <ul class="submenu">
+            <li><a href="#">Test requests</a></li>
+            <li><a href="#">Upload reports</a></li>
+          </ul>
+        </li>
+        <li>
+          <button class="parent" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg>Billing<svg class="chev ico" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+          <ul class="submenu">
+            <li><a href="#">Invoices</a></li>
+            <li><a href="#">Insurance claims</a></li>
+            <li><a href="#">Payments</a></li>
+          </ul>
+        </li>
+
+        <li class="group-title">Administration</li>
+        <li>
+          <button class="parent" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Reports<svg class="chev ico" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+          <ul class="submenu">
+            <li><a href="#">Daily summary</a></li>
+            <li><a href="#">Revenue</a></li>
+            <li><a href="#">Department-wise</a></li>
+          </ul>
+        </li>
+        <li>
+          <button class="parent" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>Settings<svg class="chev ico" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+          <ul class="submenu">
+            <li><a href="#">Staff accounts</a></li>
+            <li><a href="#">Departments</a></li>
+            <li><a href="#">Hospital profile</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="burger" id="burger" aria-label="Open menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      <div class="input search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></svg><input type="search" placeholder="Search patients, doctors, invoices" aria-label="Search"></div>
+      <div class="top-right">
+        <button class="bell" aria-label="Notifications"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8a6 6 0 0112 0c0 7 3 9 3 9H3s3-2 3-9M10 21a2 2 0 004 0"/></svg><i></i></button>
+        <div class="user"><span class="avatar" id="avatar">A</span><div><b id="userName">Admin</b><small id="userRole">Administrator</small></div></div>
+        <button class="logout" id="logout">Sign out</button>
+      </div>
+    </header>
+
+    <section class="content">
+      <h1 id="greeting">Good morning</h1>
+      <p class="lead">Here is what is happening across the hospital today.</p>
+
+      <div class="stats">
+        <div class="stat"><span>Patients today</span><b>248</b><em>+12 since yesterday</em></div>
+        <div class="stat"><span>Appointments</span><b>86</b><em>14 still to be seen</em></div>
+        <div class="stat"><span>Beds occupied</span><b>182 / 220</b><em>83% occupancy</em></div>
+        <div class="stat"><span>Emergency cases</span><b>9</b><em style="color:var(--coral)">3 awaiting triage</em></div>
+      </div>
+
+      <div class="grid">
+        <div class="panel">
+          <h3>Upcoming appointments</h3>
+          <div class="table-wrap"><table>
+            <thead><tr><th>Patient</th><th>Doctor</th><th>Department</th><th>Time</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>Ananya Sen</td><td>Dr. R. Mukherjee</td><td>Cardiology</td><td>09:30</td><td><span class="badge b-ok">Checked in</span></td></tr>
+              <tr><td>Rahul Das</td><td>Dr. S. Banerjee</td><td>Orthopaedics</td><td>10:00</td><td><span class="badge b-wait">Waiting</span></td></tr>
+              <tr><td>Meera Ghosh</td><td>Dr. P. Roy</td><td>Paediatrics</td><td>10:15</td><td><span class="badge b-wait">Waiting</span></td></tr>
+              <tr><td>Imran Khan</td><td>Dr. A. Sharma</td><td>Emergency</td><td>10:20</td><td><span class="badge b-urg">Urgent</span></td></tr>
+              <tr><td>Sunita Paul</td><td>Dr. L. Chatterjee</td><td>Gynaecology</td><td>11:00</td><td><span class="badge b-ok">Confirmed</span></td></tr>
+            </tbody>
+          </table></div>
+        </div>
+
+        <div class="panel">
+          <h3>Ward occupancy</h3>
+          <div class="bar"><div><span>General ward</span><b>78%</b></div><span class="track"><span class="fill" style="width:78%"></span></span></div>
+          <div class="bar"><div><span>ICU</span><b>92%</b></div><span class="track"><span class="fill hot" style="width:92%"></span></span></div>
+          <div class="bar"><div><span>Maternity</span><b>64%</b></div><span class="track"><span class="fill" style="width:64%"></span></span></div>
+          <div class="bar"><div><span>Paediatrics</span><b>71%</b></div><span class="track"><span class="fill" style="width:71%"></span></span></div>
+        </div>
+
+        <div class="panel" style="grid-column:1/-1">
+          <h3>Outpatient visits this week</h3>
+          <div class="chart-wrap"><div class="chart">
+            <span style="height:62%" data-d="Mon"></span><span style="height:75%" data-d="Tue"></span><span style="height:58%" data-d="Wed"></span>
+            <span style="height:88%" data-d="Thu"></span><span style="height:70%" data-d="Fri"></span><span style="height:45%" data-d="Sat"></span><span style="height:30%" data-d="Sun"></span>
+          </div></div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>
